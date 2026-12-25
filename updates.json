@@ -1,7 +1,7 @@
 {
-    "version": "1.9.2",
-    "changelog": "Fixes Deploy error if 'Off' is selected for Hokkaido",
-    "url": "https://github.com/Kevin-Rudd/AOMUpdate/releases/download/1.9.2/Accent.Overhaul.1.9.2.zip"
+    "version": "1.10.0",
+    "changelog": "YOU MUST GRAB SIMPLE MOD FRAMEWORK 3 TO UPDATE \n- Updates for SMF3, removes JP deploy script \n- Re-does Japanese voicesets from scratch with better method, voicesets now use generic NPCs instead of story targets, adds an extra guard voiceset (5 Japanese voicesets in total in Hokkaido) \n- USA: New option to include mission targets voices (~13) in general NPC voice pools\n- Fixes two lines being broken for Hush’ voiceset\n- Gives Bruce Lee a couple more lines\n- Alternate greeting lines for Van Damme and Stuyvesant\n- Paris: Replaces voice of some local guards who were still American\n- Fixes Chinese sentry frisk lines not having mouth movement",
+    "url": "https://github.com/Kevin-Rudd/AOMUpdate/releases/download/1.10.0/Accent.Overhaul.1.10.0.zip"
 }
 
 
